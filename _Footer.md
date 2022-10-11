@@ -1,0 +1,1 @@
+Maliek News 2022 Copyrights 
